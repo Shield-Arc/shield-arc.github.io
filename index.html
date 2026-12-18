@@ -3,64 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perimeter — Tower Defense &amp; Factory Building Game | Shield Arc</title>
-    <meta name="description" content="Perimeter is a sci-fi mobile game where you defend your tower against endless alien waves, build automated factories, research new tech, and collect powerful gear. Free on Google Play.">
-    <meta name="keywords" content="Perimeter, tower defense, factory automation, sci-fi game, Shield Arc, mobile game, Google Play, Android game, indie game">
-    <meta name="theme-color" content="#07020d">
+    <title>Perimeter — Tower Defense &amp; Factory Automation | Shield Arc</title>
+    <meta name="description" content="Defend your core against endless alien waves, specialize into 4 Tower Classes with 708-node Mastery Trees, and grow a persistent conveyor-belt factory between runs. Free on Google Play.">
+    <meta name="keywords" content="Perimeter, tower defense, factory automation, Tower Classes, mobile game, Shield Arc, Google Play, Android game">
+    <meta name="theme-color" content="#110026">
 
-    <!-- Open Graph / Facebook / Discord -->
+    <!-- Open Graph / Discord -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://shieldarc.com/">
-    <meta property="og:title" content="Perimeter — Tower Defense &amp; Factory Building Game">
-    <meta property="og:description" content="Defend your tower against waves of aliens, build conveyor-belt factories, research super weapons, and collect gear with unique skills. Free on Google Play.">
-    <meta property="og:image" content="assets/Feature_Graphic_1024x500.png">
+    <meta property="og:url" content="https://shieldarc.dev/">
+    <meta property="og:title" content="Perimeter — Tower Defense &amp; Factory Automation">
+    <meta property="og:description" content="Defend your core, choose a Tower Class, grow a persistent factory, and survive 9 escalating sectors. Free on Google Play.">
+    <meta property="og:image" content="https://shieldarc.dev/assets/Feature_Graphic_1024x500.png">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="500">
+    <meta property="og:site_name" content="Shield Arc">
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="Perimeter — Tower Defense &amp; Factory Building Game">
-    <meta property="twitter:description" content="Defend your tower against waves of aliens, build conveyor-belt factories, research super weapons, and collect gear with unique skills. Free on Google Play.">
-    <meta property="twitter:image" content="assets/Feature_Graphic_1024x500.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Perimeter — Tower Defense &amp; Factory Automation">
+    <meta name="twitter:description" content="Defend your core, master 4 Tower Classes, and engineer a persistent factory. Free on Google Play.">
+    <meta name="twitter:image" content="https://shieldarc.dev/assets/Feature_Graphic_1024x500.png">
+    <meta name="twitter:site" content="@Shield_Arc">
+
+    <link rel="canonical" href="https://shieldarc.dev/">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/LOGO_512.png">
+    <link rel="apple-touch-icon" href="assets/game_icon_512.png">
 
-    <!-- Fonts -->
+    <!-- Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&amp;family=Space+Grotesk:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
 
-    <!-- Styles -->
+    <link rel="preload" as="image" href="assets/ss_command_deck.webp" fetchpriority="high">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://shieldarc.dev/#org",
+                "name": "Shield Arc",
+                "url": "https://shieldarc.dev/",
+                "logo": "https://shieldarc.dev/shieldArc1080.png",
+                "email": "shieldarcofficial@gmail.com",
+                "sameAs": ["https://x.com/Shield_Arc", "https://discord.gg/dzpsaGjPqs"]
+            },
+            {
+                "@type": ["VideoGame", "MobileApplication"],
+                "name": "Perimeter",
+                "url": "https://shieldarc.dev/",
+                "description": "Tower defense meets factory automation. Defend your core against endless alien waves, specialize into 4 Tower Classes, and grow a persistent conveyor-belt factory between runs.",
+                "image": "https://shieldarc.dev/assets/Feature_Graphic_1024x500.png",
+                "genre": ["Tower Defense", "Strategy", "Factory Automation"],
+                "gamePlatform": "Android",
+                "operatingSystem": "Android",
+                "applicationCategory": "GameApplication",
+                "installUrl": "https://play.google.com/store/apps/details?id=com.shieldarc.perimeter",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+                "author": { "@id": "https://shieldarc.dev/#org" },
+                "publisher": { "@id": "https://shieldarc.dev/#org" },
+                "trailer": {
+                    "@type": "VideoObject",
+                    "name": "Perimeter - Official Gameplay Trailer",
+                    "description": "Tower combat, factory building, mounted turrets, and super weapons in Perimeter.",
+                    "thumbnailUrl": "https://shieldarc.dev/assets/Feature_Graphic_1024x500.png",
+                    "embedUrl": "https://www.youtube.com/embed/S7LjdiKcKpY",
+                    "contentUrl": "https://www.youtube.com/watch?v=S7LjdiKcKpY"
+                }
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
-    <!-- Ambient Background Effects -->
-    <div class="background-animation" aria-hidden="true"></div>
-    <div class="grid-overlay" aria-hidden="true"></div>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <div class="space-backdrop" aria-hidden="true"></div>
+    <div class="tactical-grid" aria-hidden="true"></div>
 
-    <!-- Navigation Bar -->
-    <header class="navbar" id="top">
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
         <div class="nav-content">
-            <a href="#top" class="nav-brand">
+            <a href="#top" class="nav-brand" aria-label="Shield Arc home">
                 <img src="shieldArc1080.png" alt="Shield Arc Logo" class="nav-logo">
                 <span class="nav-title">Shield Arc</span>
             </a>
 
             <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
                 <a href="#trailer" class="nav-link">Trailer</a>
+                <a href="#loop" class="nav-link">Gameplay</a>
+                <a href="#classes" class="nav-link">Classes</a>
                 <a href="#features" class="nav-link">Features</a>
-                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#gallery" class="nav-link">Screenshots</a>
+                <a href="#faq" class="nav-link">FAQ</a>
             </nav>
 
             <div class="nav-actions">
-                <a href="https://play.google.com/store/apps/details?id=com.shieldarc.perimeter" class="nav-cta" target="_blank" rel="noopener">
-                    <svg class="google-play-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                        <path d="M3.609 1.814L13.792 12 3.61 22.186c-.378-.363-.61-.88-.61-1.464V3.278c0-.584.232-1.101.61-1.464zM15.207 13.414l2.428 2.428-11.758 6.72 9.33-9.148zm0-2.828L5.877 1.438l11.758 6.72-2.428 2.428zm1.414 1.414l3.197-3.197c.435-.435.682-1.026.682-1.643s-.247-1.208-.682-1.643L16.621 12l3.197 3.197c.435-.435.682-1.026.682-1.643s-.247-1.208-.682-1.643l-3.197-3.197z"/>
+                <a href="https://discord.gg/dzpsaGjPqs" class="nav-icon-btn" target="_blank" rel="noopener" aria-label="Join Perimeter Discord">
+                    <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+                        <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
                     </svg>
-                    <span>Get Perimeter</span>
                 </a>
 
-                <!-- Mobile Menu Button -->
-                <button class="mobile-toggle" aria-label="Toggle navigation menu" id="mobileToggle">
+                <a href="https://play.google.com/store/apps/details?id=com.shieldarc.perimeter" class="nav-cta" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                        <path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/>
+                    </svg>
+                    <span>Play Free</span>
+                </a>
+
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -69,269 +125,566 @@
         </div>
     </header>
 
-    <main>
-        <!-- Hero Section -->
+    <main id="main">
+        <span id="top"></span>
+        <!-- Hero -->
         <section class="hero">
-            <div class="hero-content glass-panel">
-                <div class="hero-badge">
-                    <span class="badge-dot"></span>
-                    <span class="badge-text">FREE TO PLAY</span>
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="hero-brand-lockup">
+                        <img src="assets/game_icon_512.webp" alt="Perimeter App Icon" class="hero-app-icon" width="512" height="512">
+                        <img src="assets/perimeter_logo.svg" alt="Perimeter" class="hero-wordmark">
+                        <h1 class="sr-only">Perimeter</h1>
+                    </div>
+
+                    <p class="hero-tagline">Tower Defense Meets Factory Automation.</p>
+
+                    <p class="hero-description">
+                        Hold off endless alien waves with your central tower, then return to your planetary factory to lay conveyor belts, refine ores, and build heavy mounted turrets. Specialize into 4 Tower Classes, equip gear with visual combat skills, and push across 9 sectors.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="https://play.google.com/store/apps/details?id=com.shieldarc.perimeter" class="btn btn-gold" target="_blank" rel="noopener">
+                            <span class="btn-ink-badge">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                                    <path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/>
+                                </svg>
+                            </span>
+                            <span>Download on Google Play</span>
+                        </a>
+
+                        <a href="#trailer" class="btn btn-ghost">
+                            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                                <polygon points="6,3 20,12 6,21"/>
+                            </svg>
+                            <span>Watch Trailer</span>
+                        </a>
+
+                        <a href="https://discord.gg/dzpsaGjPqs" class="btn btn-violet" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                            </svg>
+                            <span>Discord</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <div class="highlight-stat">
+                            <span class="highlight-value">9</span>
+                            <span class="highlight-label">Sectors</span>
+                        </div>
+                        <div class="highlight-stat">
+                            <span class="highlight-value">4</span>
+                            <span class="highlight-label">Tower Classes</span>
+                        </div>
+                        <div class="highlight-stat">
+                            <span class="highlight-value">44</span>
+                            <span class="highlight-label">Buildings</span>
+                        </div>
+                        <div class="highlight-stat">
+                            <span class="highlight-value">18</span>
+                            <span class="highlight-label">Gear Skills</span>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="logo-wrapper">
-                    <img src="assets/LOGO_512.png" alt="Perimeter Game Logo" class="hero-game-logo">
-                    <h1 class="sr-only">Perimeter</h1>
-                </div>
+                <!-- Clean Phone Preview -->
+                <div class="hero-device-col">
+                    <div class="phone-stage">
+                        <div class="phone-ambient-glow"></div>
+                        <div class="phone-bezel">
+                            <div class="phone-screen-frame">
+                                <img src="assets/ss_command_deck.webp" alt="Perimeter Home Screen" class="phone-screen-img" id="heroPhoneImg" width="720" height="1280" fetchpriority="high">
+                            </div>
+                        </div>
+                    </div>
 
-                <p class="game-subtitle">Defend. Build. Upgrade. Repeat.</p>
-                
-                <p class="game-description">
-                    Defend your tower against endless waves of aliens, build a full factory with conveyor belts and assembly lines, research powerful tech upgrades, and equip gear with unique combat skills. How far can you push across 9 sectors?
-                </p>
-
-                <div class="hero-actions">
-                    <a href="https://play.google.com/store/apps/details?id=com.shieldarc.perimeter" class="btn btn-primary" target="_blank" rel="noopener">
-                        <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                            <path d="M3.609 1.814L13.792 12 3.61 22.186c-.378-.363-.61-.88-.61-1.464V3.278c0-.584.232-1.101.61-1.464zM15.207 13.414l2.428 2.428-11.758 6.72 9.33-9.148zm0-2.828L5.877 1.438l11.758 6.72-2.428 2.428zm1.414 1.414l3.197-3.197c.435-.435.682-1.026.682-1.643s-.247-1.208-.682-1.643L16.621 12l3.197 3.197c.435-.435.682-1.026.682-1.643s-.247-1.208-.682-1.643l-3.197-3.197z"/>
-                        </svg>
-                        <span>Download on Google Play</span>
-                    </a>
-                    <a href="#trailer" class="btn btn-secondary">
-                        <svg class="btn-icon play-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                            <polygon points="5 3 19 12 5 21 5 3"/>
-                        </svg>
-                        <span>Watch Trailer</span>
-                    </a>
-                </div>
-
-                <!-- Live Game Stat Badges -->
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <span class="stat-number">9</span>
-                        <span class="stat-label">Sectors</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat-item">
-                        <span class="stat-number">39</span>
-                        <span class="stat-label">Buildings</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat-item">
-                        <span class="stat-number">6</span>
-                        <span class="stat-label">Tech Eras</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat-item">
-                        <span class="stat-number">30+</span>
-                        <span class="stat-label">Upgrades</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat-item">
-                        <span class="stat-number">18</span>
-                        <span class="stat-label">Unique Skills</span>
+                    <div class="hero-screen-tabs" role="group" aria-label="Preview game screens">
+                        <button class="hero-tab-btn active" type="button" aria-pressed="true" data-screen="assets/ss_command_deck.webp" data-alt="Perimeter Home Screen" data-accent="#b48cff">Home</button>
+                        <button class="hero-tab-btn" type="button" aria-pressed="false" data-screen="assets/ss_combat_hud.webp" data-alt="Perimeter Boss Wave Combat" data-accent="#3fd8ff">Combat</button>
+                        <button class="hero-tab-btn" type="button" aria-pressed="false" data-screen="assets/ss_tree_gatling.webp" data-alt="Perimeter Class Mastery Tree" data-accent="#ffbf1f">Class Tree</button>
+                        <button class="hero-tab-btn" type="button" aria-pressed="false" data-screen="assets/ss_factory_closeup.webp" data-alt="Perimeter Factory Automation" data-accent="#3ee08f">Factory</button>
                     </div>
                 </div>
-            </div>
-
-            <div class="hero-image-wrapper">
-                <div class="hero-image-glow"></div>
-                <img src="assets/perimeter.png" alt="Perimeter Gameplay Banner" class="hero-image">
             </div>
         </section>
 
-        <!-- Official Trailer Section -->
-        <section class="trailer-section" id="trailer">
-            <div class="section-header">
-                <span class="section-tag">OFFICIAL TRAILER</span>
-                <h2 class="section-title">See the Game in Action</h2>
-                <p class="section-subtitle">Watch gameplay footage showing tower combat, factory building, and super weapon attacks.</p>
-            </div>
-
-            <div class="trailer-container glass-panel">
-                <div class="video-ambient-glow"></div>
-                <div class="trailer-meta">
-                    <div class="trailer-info">
-                        <span class="trailer-badge">TRAILER</span>
-                        <span class="trailer-text">Official Perimeter Trailer</span>
-                    </div>
-                    <a href="https://www.youtube.com/watch?v=S7LjdiKcKpY" target="_blank" rel="noopener" class="youtube-direct-link">
-                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                        </svg>
-                        <span>Open on YouTube</span>
-                    </a>
+        <!-- Gameplay Trailer -->
+        <section class="section-block" id="trailer">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <h2 class="section-title">See Perimeter in Action</h2>
+                    <p class="section-subtitle">Watch tower combat, factory building, mounted turrets, and super weapons come together in real time.</p>
                 </div>
-                <div class="video-wrapper" id="videoWrapper">
-                    <div class="video-poster" id="videoPoster">
-                        <img src="assets/Feature_Graphic_1024x500.png" alt="Perimeter Trailer" class="poster-img" />
-                        <div class="poster-overlay">
-                            <button class="play-trigger" id="playTrailerBtn" aria-label="Play Perimeter Trailer">
-                                <div class="play-icon-box">
-                                    <svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor">
-                                        <polygon points="6,3 20,12 6,21"></polygon>
-                                    </svg>
+
+                <div class="kit-panel trailer-container reveal-item">
+                    <div class="video-wrapper" id="videoWrapper">
+                        <div class="video-poster" id="videoPoster">
+                            <img src="assets/Feature_Graphic_1024x500.webp" alt="Perimeter Trailer Thumbnail" class="poster-img">
+                            <div class="poster-overlay">
+                                <button class="play-trigger" id="playTrailerBtn" type="button" aria-label="Play Perimeter Trailer">
+                                    <span class="play-icon-box">
+                                        <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true">
+                                            <polygon points="6,3 20,12 6,21"></polygon>
+                                        </svg>
+                                    </span>
+                                    <span class="play-pulse"></span>
+                                </button>
+                                <span class="play-text">Watch Trailer</span>
+                            </div>
+                        </div>
+                        <div id="videoEmbedContainer"></div>
+                    </div>
+
+                    <div class="trailer-footer-link">
+                        <a href="https://www.youtube.com/watch?v=S7LjdiKcKpY" target="_blank" rel="noopener" class="youtube-direct-link">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                            <span>Watch on YouTube</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Loop -->
+        <section class="section-block" id="loop">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <h2 class="section-title">How a Run Plays</h2>
+                    <p class="section-subtitle">Runs, your factory, and long-term upgrades feed each other. Progress in one makes the others stronger.</p>
+                </div>
+
+                <ol class="loop-grid">
+                    <li class="kit-panel loop-card reveal-item" style="--loop-accent: #3fd8ff;">
+                        <span class="loop-step">01</span>
+                        <h3>Defend</h3>
+                        <p>Start a run from the home screen. Your tower holds the center of the ring and fires on its own. Spend Gold mid-round on attack, defense, and income, and survive waves that escalate into elites and bosses.</p>
+                    </li>
+                    <li class="kit-panel loop-card reveal-item" style="--loop-accent: #3ee08f;">
+                        <span class="loop-step">02</span>
+                        <h3>Build a Factory</h3>
+                        <p>Unlocked in Sector 2, your planetary factory is its own progression that never resets between runs. Expand land, drill ore, route conveyors, smelt and assemble parts, research new machines, and construct turrets that mount around your tower in every fight. It keeps producing while the game is open.</p>
+                    </li>
+                    <li class="kit-panel loop-card reveal-item" style="--loop-accent: #ffbf1f;">
+                        <span class="loop-step">03</span>
+                        <h3>Grow</h3>
+                        <p>Bring Scrap, Nanites, and gear home. Buy permanent upgrades, climb your class Mastery Tree, run Lab research, and push into the next sector.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Tower Classes & Mastery Constellations -->
+        <section class="section-block" id="classes">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <h2 class="section-title">Choose Your Tower Class</h2>
+                    <p class="section-subtitle">
+                        Unlock Tower Classes at Sector 1 Wave 30. Every class has its own 708-node Mastery Tree with 8 Ultimates and 4 Mods, and you socket 2 of each to shape your build.
+                    </p>
+                </div>
+
+                <div class="classes-tabs" role="tablist" aria-label="Tower Classes">
+                    <button class="class-tab-btn active" type="button" role="tab" aria-selected="true" aria-controls="classPanel" data-class="gatling" style="--tab-accent: #ffa62b;">
+                        <span class="class-tab-dot"></span>
+                        <span>Gatling</span>
+                    </button>
+                    <button class="class-tab-btn" type="button" role="tab" aria-selected="false" aria-controls="classPanel" data-class="laser" style="--tab-accent: #3fd8ff;">
+                        <span class="class-tab-dot"></span>
+                        <span>Laser</span>
+                    </button>
+                    <button class="class-tab-btn" type="button" role="tab" aria-selected="false" aria-controls="classPanel" data-class="missile" style="--tab-accent: #ff6b6b;">
+                        <span class="class-tab-dot"></span>
+                        <span>Missile</span>
+                    </button>
+                    <button class="class-tab-btn" type="button" role="tab" aria-selected="false" aria-controls="classPanel" data-class="sniper" style="--tab-accent: #b48cff;">
+                        <span class="class-tab-dot"></span>
+                        <span>Sniper</span>
+                    </button>
+                </div>
+
+                <div class="kit-panel class-showcase-panel reveal-item" id="classPanel" role="tabpanel" aria-live="polite">
+                    <div class="class-showcase-grid">
+                        <div>
+                            <div class="class-hero-row">
+                                <div class="icon-well class-icon-well">
+                                    <img src="assets/ico_class_gatling.png" alt="Gatling Gun Icon" id="classIconImg">
                                 </div>
-                                <div class="play-pulse"></div>
-                            </button>
-                            <span class="play-text">WATCH TRAILER</span>
+                                <div>
+                                    <h3 class="class-title" id="classTitle">Gatling Gun</h3>
+                                    <div class="class-role" id="classRole">Sustained Ballistic DPS</div>
+                                </div>
+                            </div>
+
+                            <p class="class-desc" id="classDesc">
+                                A rapid-fire bullet hose whose barrels spin up the longer it fires, shredding swarms and armor alike.
+                            </p>
+
+                            <ul class="class-perks-list" id="classPerksList">
+                                <li class="class-perk-item">
+                                    <span class="perk-diamond"></span>
+                                    <div>
+                                        <span class="class-perk-title">Spin-Up &amp; Burning Rounds</span>
+                                        <span class="class-perk-copy">Fire rate climbs during continuous fire. Max Spin pushes the bonus to +60% Attack Speed, and Burning Rounds sets enemies alight at full spin.</span>
+                                    </div>
+                                </li>
+                                <li class="class-perk-item">
+                                    <span class="perk-diamond"></span>
+                                    <div>
+                                        <span class="class-perk-title">Micro Rounds &amp; Death Shards</span>
+                                        <span class="class-perk-copy">Every 10th shot fires 6 homing micro-rounds, and Death Shards bursts each kill into 4 shrapnel shards that seek the next target.</span>
+                                    </div>
+                                </li>
+                                <li class="class-perk-item">
+                                    <span class="perk-diamond"></span>
+                                    <div>
+                                        <span class="class-perk-title">Stacking Damage &amp; Giant Slayer</span>
+                                        <span class="class-perk-copy">Each hit makes the target take 2% more damage, up to +20%, while Giant Slayer deals +60% to Tanks and Elites.</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="class-preview-col">
+                            <div class="class-preview-frame">
+                                <img src="assets/ss_tree_gatling.webp" alt="Gatling Gun Mastery Tree" id="classPreviewImg">
+                            </div>
                         </div>
                     </div>
-                    <div id="videoEmbedContainer"></div>
                 </div>
             </div>
         </section>
 
-        <!-- Core Gameplay Pillars -->
-        <section class="features" id="features">
-            <div class="section-header">
-                <span class="section-tag">CORE GAMEPLAY</span>
-                <h2 class="section-title">What's Inside Perimeter</h2>
-                <p class="section-subtitle">Defend your core against relentless waves, automate resource supply lines, and craft powerful gear to conquer hostile sectors.</p>
-            </div>
-
-            <div class="feature-grid">
-                <!-- Card 1: Sector Defense -->
-                <div class="feature-card glass-panel">
-                    <div class="feature-card-header">
-                        <span class="feature-badge">Sector Defense</span>
-                        <div class="feature-img-wrapper">
-                            <img src="assets/Game1.png" alt="Sector Combat Gameplay" class="feature-img" loading="lazy" style="object-position: center 42.5%;">
-                        </div>
-                    </div>
-                    <h3>9 Sectors &amp; Endless Waves</h3>
-                    <p>Push through 9 increasingly difficult sectors, each with tougher enemies and bigger bosses. Survive as long as you can!</p>
+        <!-- Features & Super Weapons -->
+        <section class="section-block" id="features">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <h2 class="section-title">Everything You Can Build &amp; Unlock</h2>
+                    <p class="section-subtitle">
+                        Every part of Perimeter feeds back into your tower — from conveyor-belt production lines to rare gear and weekly tournaments.
+                    </p>
                 </div>
 
-                <!-- Card 2: Factory Automation -->
-                <div class="feature-card glass-panel">
-                    <div class="feature-card-header">
-                        <span class="feature-badge">Automation</span>
-                        <div class="feature-img-wrapper">
-                            <img src="assets/Factory2.png" alt="Industrial Factory Grid" class="feature-img" loading="lazy">
+                <div class="features-grid">
+                    <article class="kit-panel feature-card reveal-item">
+                        <div class="feature-visual">
+                            <img src="assets/ss_factory_closeup.webp" alt="Perimeter Conveyor Belt Factory" loading="lazy" style="object-position: center 48%;">
                         </div>
-                    </div>
-                    <h3>Industrial Factory Automation</h3>
-                    <p>Place conveyor belts, build drills, furnaces, and assemblers. Construct 39 distinct factory structures across multiple tiers to craft advanced components and power your defenses.</p>
+                        <h3>Live Factory Automation</h3>
+                        <p>
+                            A persistent factory that carries over between runs: expand land chunks, mine raw ores, route conveyor belts and splitters, run boilers and steam grids, and save your best layouts as shareable blueprints.
+                        </p>
+                    </article>
+
+                    <article class="kit-panel feature-card reveal-item">
+                        <div class="feature-visual">
+                            <img src="assets/ss_gear_items.webp" alt="Perimeter Gear Items and Inventory" loading="lazy" style="object-position: center 10%;">
+                        </div>
+                        <h3>Gear Fusion &amp; Visual Skills</h3>
+                        <p>
+                            Equip Weapons, Armor, Relics, and Enhancers across 6 rarities from Common to Divine. Each Epic+ piece adds an on-screen skill like Phantom Aegis shields or Overload Charge boss strikes.
+                        </p>
+                    </article>
+
+                    <article class="kit-panel feature-card reveal-item">
+                        <div class="feature-visual">
+                            <img src="assets/ss_power_cards.webp" alt="Perimeter Power Cards" loading="lazy" style="object-position: center 20%;">
+                        </div>
+                        <h3>13 Power Cards</h3>
+                        <p>
+                            Collect and level up 13 tactical cards across 8 ranks, then slot up to 6 active cards like Second Wind or Swarm Beacon to tailor every run.
+                        </p>
+                    </article>
+
+                    <article class="kit-panel feature-card reveal-item">
+                        <div class="feature-visual">
+                            <img src="assets/ss_upgrades.webp" alt="Perimeter Permanent Upgrades" loading="lazy" style="object-position: center 18%;">
+                        </div>
+                        <h3>Upgrades &amp; Dual Research</h3>
+                        <p>
+                            Spend Scrap on 30 permanent tower upgrades with full category resets, run timed Lab researches for Overshield and speed boosts, and feed crafted parts into the Factory Tech Tree.
+                        </p>
+                    </article>
+
+                    <article class="kit-panel feature-card reveal-item">
+                        <div class="feature-visual">
+                            <img src="assets/ss_turret_panel.webp" alt="Perimeter Mounted Turret Panel" loading="lazy" style="object-position: center 50%;">
+                        </div>
+                        <h3>Mounted Turrets</h3>
+                        <p>
+                            Assemble Gatling, Missile, Laser, and Railgun turrets in your factory and mount them in up to 8 slots around your tower.
+                        </p>
+                    </article>
+
+                    <article class="kit-panel feature-card reveal-item">
+                        <div class="feature-visual">
+                            <img src="assets/ss_tournament.webp" alt="Perimeter Weekly Tournament Leaderboard" loading="lazy" style="object-position: center 15%;">
+                        </div>
+                        <h3>Weekly Tournaments</h3>
+                        <p>
+                            Test your build in weekly 30-player lobbies and climb 18 divisions from Bronze to Challenger, with bigger rewards for every top-15 finish.
+                        </p>
+                    </article>
+
+                    <article class="kit-panel feature-card reveal-item">
+                        <div class="feature-visual">
+                            <img src="assets/ss_lotus_combat.webp" alt="Perimeter Blossom Skin and No-GUI Mode" loading="lazy" style="object-position: center 48%;">
+                        </div>
+                        <h3>Skins, Lighting &amp; Battery Saver</h3>
+                        <p>
+                            Unlock Legendary skins with custom explosion lights and 30 space backgrounds. Hide the HUD for a clean view or turn on Battery Saver and OLED screen protection for long runs.
+                        </p>
+                    </article>
                 </div>
 
-                <!-- Card 3: Deep Tech Tree -->
-                <div class="feature-card glass-panel">
-                    <div class="feature-card-header">
-                        <span class="feature-badge">Research Lab</span>
-                        <div class="feature-img-wrapper">
-                            <img src="assets/ResearchTree.png" alt="Laboratory Research Tech Tree" class="feature-img" loading="lazy" style="object-position: center 55%;">
-                        </div>
+                <!-- 6 Super Weapons Strip -->
+                <div class="weapons-block">
+                    <div class="weapons-subhead reveal-item">
+                        <h3>6 Unlockable Super Weapons</h3>
+                        <p>Unlock with Nanites starting at Sector 2 Wave 50 and toggle each ability mid-round.</p>
                     </div>
-                    <h3>30+ Upgrades &amp; Lab Research</h3>
-                    <p>Spend scrap on permanent tower upgrades for damage, health, and range. Research advanced industrial tech in the lab using factory components to unlock game-changing bonuses and super weapon upgrades.</p>
-                </div>
 
-                <!-- Card 4: Equipment & Recycling -->
-                <div class="feature-card glass-panel">
-                    <div class="feature-card-header">
-                        <span class="feature-badge">Equipment</span>
-                        <div class="feature-img-wrapper">
-                            <img src="assets/Items.png" alt="Modular Equipment and Gear" class="feature-img" loading="lazy" style="object-position: center 75%;">
-                        </div>
-                    </div>
-                    <h3>Legendary Gear &amp; Unique Skills</h3>
-                    <p>Equip items across 4 gear slots (Weapon, Armor, Relic, Enhancer), each with unique combat skills — shockwaves, chain lightning, healing pulses, and more.</p>
-                </div>
+                    <div class="arsenal-grid">
+                        <article class="kit-panel weapon-card reveal-item" style="--wep-accent: #ffbf1f;">
+                            <div class="icon-well">
+                                <img src="assets/ico_sw_spotlight.png" alt="Spotlight Icon" loading="lazy">
+                            </div>
+                            <div>
+                                <h4 class="weapon-name">Spotlight</h4>
+                                <p class="weapon-desc">Locks radiant beams onto tough enemies, multiplying all damage they take inside the cone.</p>
+                            </div>
+                        </article>
 
-                <!-- Card 5: Power Cards -->
-                <div class="feature-card glass-panel">
-                    <div class="feature-card-header">
-                        <span class="feature-badge">Deckbuilding</span>
-                        <div class="feature-img-wrapper">
-                            <img src="assets/PowerCards.png" alt="Tactical Power Cards" class="feature-img" loading="lazy" style="object-position: center 60%;">
-                        </div>
-                    </div>
-                    <h3>Tactical Power Cards</h3>
-                    <p>Unlock up to 6 active card slots and equip powerful tactical cards from a collection of 10 to boost your attack speed, damage, and shields.</p>
-                </div>
+                        <article class="kit-panel weapon-card reveal-item" style="--wep-accent: #3fd8ff;">
+                            <div class="icon-well">
+                                <img src="assets/ico_sw_chain_lightning.png" alt="Chain Lightning Icon" loading="lazy">
+                            </div>
+                            <div>
+                                <h4 class="weapon-name">Chain Lightning</h4>
+                                <p class="weapon-desc">Arcs high-voltage lightning across packed swarms whenever your shots land.</p>
+                            </div>
+                        </article>
 
-                <!-- Card 6: Cosmetics & Dynamic Lighting -->
-                <div class="feature-card glass-panel">
-                    <div class="feature-card-header">
-                        <span class="feature-badge">Visuals &amp; QoL</span>
-                        <div class="feature-img-wrapper">
-                            <img src="assets/ScreensScreen_0.png" alt="Tower Skins and Themes" class="feature-img" loading="lazy" style="object-position: center 41%;">
-                        </div>
+                        <article class="kit-panel weapon-card reveal-item" style="--wep-accent: #ff6b6b;">
+                            <div class="icon-well">
+                                <img src="assets/ico_sw_missile_barrage.png" alt="Missile Barrage Icon" loading="lazy">
+                            </div>
+                            <div>
+                                <h4 class="weapon-name">Missile Barrage</h4>
+                                <p class="weapon-desc">Fires homing missile salvos with splash blast augments and escalating hit damage.</p>
+                            </div>
+                        </article>
+
+                        <article class="kit-panel weapon-card reveal-item" style="--wep-accent: #3ee08f;">
+                            <div class="icon-well">
+                                <img src="assets/ico_sw_prosperity.png" alt="Prosperity Icon" loading="lazy">
+                            </div>
+                            <div>
+                                <h4 class="weapon-name">Prosperity</h4>
+                                <p class="weapon-desc">Boosts Gold and Scrap drops from every defeated alien during its active surge.</p>
+                            </div>
+                        </article>
+
+                        <article class="kit-panel weapon-card reveal-item" style="--wep-accent: #b48cff;">
+                            <div class="icon-well">
+                                <img src="assets/ico_sw_black_hole.png" alt="Black Hole Icon" loading="lazy">
+                            </div>
+                            <div>
+                                <h4 class="weapon-name">Black Hole</h4>
+                                <p class="weapon-desc">Pulls waves of enemies into a collapsing singularity and crushes them over time.</p>
+                            </div>
+                        </article>
+
+                        <article class="kit-panel weapon-card reveal-item" style="--wep-accent: #53d2c1;">
+                            <div class="icon-well">
+                                <img src="assets/ico_sw_time_freeze.png" alt="Time Freeze Icon" loading="lazy">
+                            </div>
+                            <div>
+                                <h4 class="weapon-name">Time Freeze</h4>
+                                <p class="weapon-desc">Knocks back and freezes approaching aliens in place so your tower can clear the ring.</p>
+                            </div>
+                        </article>
                     </div>
-                    <h3>Dynamic Lighting &amp; Skins</h3>
-                    <p>Unlock tower skins with custom explosion effects and particle trails. Play in No-GUI mode for a clean look, or enable Battery Saver to keep your phone cool during long runs.</p>
                 </div>
             </div>
         </section>
 
-        <!-- Interactive Screenshot Gallery -->
-        <section class="gallery" id="gallery">
-            <div class="section-header">
-                <span class="section-tag">GALLERY</span>
-                <h2 class="section-title">Screenshots &amp; Visuals</h2>
-                <p class="section-subtitle">Screenshots from the game showing combat, factory building, research, and items.</p>
-            </div>
-
-            <div class="carousel-container">
-                <button class="carousel-btn prev" aria-label="Previous screenshot" id="prevBtn">&#10094;</button>
-                <div class="carousel-track" id="carouselTrack">
-                    <div class="carousel-slide">
-                        <img src="assets/perimSS1.png" alt="Perimeter Combat Defense Screenshot" class="carousel-img" loading="lazy">
-                        <div class="slide-caption">Wave Defense Gameplay</div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="assets/perimSS2.png" alt="Upgraded Tower Defense" class="carousel-img" loading="lazy">
-                        <div class="slide-caption">Tower &amp; Super Weapons</div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="assets/perimSSFactory.png" alt="Conveyor Assembly Logistics" class="carousel-img" loading="lazy">
-                        <div class="slide-caption">Factory Building</div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="assets/ResearchTree.png" alt="Laboratory Tech Research" class="carousel-img" loading="lazy">
-                        <div class="slide-caption">Tech Tree &amp; Lab Research</div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="assets/Items.png" alt="Legendary Equipment &amp; Skills" class="carousel-img" loading="lazy">
-                        <div class="slide-caption">Equipment &amp; Gear</div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="assets/ScreensScreen_0.png" alt="Tower Skins and Holographic Themes" class="carousel-img" loading="lazy">
-                        <div class="slide-caption">Tower Skins &amp; Effects</div>
-                    </div>
+        <!-- Screenshots -->
+        <section class="section-block" id="gallery">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <h2 class="section-title">Screenshots</h2>
+                    <p class="section-subtitle">Browse combat, classes, factory layouts, and gear screens. Click any image to view it larger.</p>
                 </div>
-                <button class="carousel-btn next" aria-label="Next screenshot" id="nextBtn">&#10095;</button>
-            </div>
 
-            <!-- Carousel Dot Indicators -->
-            <div class="carousel-dots" id="carouselDots" aria-label="Carousel pagination"></div>
+                <div class="gallery-controls">
+                    <div class="gallery-filters" role="group" aria-label="Filter screenshots">
+                        <button class="gallery-filter-btn active" type="button" aria-pressed="true" data-filter="all">All</button>
+                        <button class="gallery-filter-btn" type="button" aria-pressed="false" data-filter="combat">Combat</button>
+                        <button class="gallery-filter-btn" type="button" aria-pressed="false" data-filter="classes">Classes &amp; Upgrades</button>
+                        <button class="gallery-filter-btn" type="button" aria-pressed="false" data-filter="factory">Factory</button>
+                        <button class="gallery-filter-btn" type="button" aria-pressed="false" data-filter="gear">Gear &amp; Cards</button>
+                    </div>
+                    <span class="gallery-count-badge" id="galleryCountBadge" aria-live="polite">1 / 13</span>
+                </div>
+
+                <div class="kit-panel carousel-shell reveal-item">
+                    <div class="carousel-container" id="carouselViewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Perimeter screenshots, use arrow keys to browse">
+                        <button class="carousel-btn prev" id="prevBtn" type="button" aria-label="Previous screenshot">&#10094;</button>
+                        <div class="carousel-track" id="carouselTrack">
+                            <div class="carousel-slide" data-cat="classes">
+                                <img src="assets/ss_command_deck.webp" alt="Perimeter Home Screen" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Home Screen &amp; Loadout Hub</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="combat">
+                                <img src="assets/ss_combat_hud.webp" alt="In-Round Boss Combat" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Boss Wave Combat &amp; In-Round Upgrades</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="combat">
+                                <img src="assets/ss_endgame_swarm.webp" alt="Mounted Turrets and Black Hole" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">8 Mounted Turrets &amp; Black Hole</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="combat">
+                                <img src="assets/ss_lotus_combat.webp" alt="No-GUI Mode with Blossom Skin" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">No-GUI Mode &amp; Blossom Skin</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="classes">
+                                <img src="assets/ss_tower_classes.webp" alt="Tower Classes Screen" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Tower Classes &amp; Ultimate Sockets</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="classes">
+                                <img src="assets/ss_tree_gatling.webp" alt="Class Mastery Constellation Tree" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Class Mastery Constellation Tree</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="factory">
+                                <img src="assets/ss_factory_mega.webp" alt="Full-Scale Automated Factory" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Full-Scale Automated Factory</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="factory">
+                                <img src="assets/ss_factory_closeup.webp" alt="Steam Power Grid, Conveyors and Turret Platform" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Steam Power Grid, Conveyors &amp; Turret Platform</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="factory">
+                                <img src="assets/ss_factory_research.webp" alt="Factory Research Tech Tree" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Factory Research Tech Tree</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="factory">
+                                <img src="assets/ss_blueprints.webp" alt="Factory Blueprint Library" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Shareable Factory Blueprints</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="classes">
+                                <img src="assets/ss_upgrades.webp" alt="Permanent Tower Upgrades" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Permanent Tower Upgrades</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="gear">
+                                <img src="assets/ss_item_skill.webp" alt="Epic Gear Substats and Unique Skill" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Equipment Substats &amp; Unique Skills</div>
+                            </div>
+                            <div class="carousel-slide" data-cat="gear">
+                                <img src="assets/ss_power_cards.webp" alt="Power Cards Deckbuilder" class="carousel-img" loading="lazy">
+                                <div class="slide-caption">Power Cards Loadout &amp; Collection</div>
+                            </div>
+                        </div>
+                        <button class="carousel-btn next" id="nextBtn" type="button" aria-label="Next screenshot">&#10095;</button>
+                    </div>
+
+                    <div class="carousel-dots" id="carouselDots" aria-label="Carousel pagination"></div>
+                    <div class="gallery-thumbs" id="galleryThumbs" aria-label="Screenshot thumbnails"></div>
+                </div>
+            </div>
         </section>
 
-        <!-- Download CTA Banner -->
-        <section class="download-banner">
-            <div class="banner-content glass-panel">
-                <div class="banner-text">
-                    <h2>Ready to Defend the Perimeter?</h2>
-                    <p>Perimeter is free on Google Play. Jump in, build your factory, and see how far you can go.</p>
+        <!-- FAQ -->
+        <section class="section-block" id="faq">
+            <div class="container faq-container">
+                <div class="section-header reveal-item">
+                    <h2 class="section-title">Questions</h2>
+                    <p class="section-subtitle">The short answers. Ask anything else on Discord.</p>
                 </div>
-                <div class="banner-actions">
-                    <a href="https://play.google.com/store/apps/details?id=com.shieldarc.perimeter" class="btn btn-primary" target="_blank" rel="noopener">
-                        <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                            <path d="M3.609 1.814L13.792 12 3.61 22.186c-.378-.363-.61-.88-.61-1.464V3.278c0-.584.232-1.101.61-1.464zM15.207 13.414l2.428 2.428-11.758 6.72 9.33-9.148zm0-2.828L5.877 1.438l11.758 6.72-2.428 2.428zm1.414 1.414l3.197-3.197c.435-.435.682-1.026.682-1.643s-.247-1.208-.682-1.643L16.621 12l3.197 3.197c.435-.435.682-1.026.682-1.643s-.247-1.208-.682-1.643l-3.197-3.197z"/>
-                        </svg>
-                        <span>Download Free on Google Play</span>
-                    </a>
+
+                <div class="faq-list reveal-item">
+                    <details class="kit-panel faq-item">
+                        <summary>Is Perimeter free to play?</summary>
+                        <p>Yes. Perimeter is free on Google Play. Optional in-app purchases are available, and rewarded video ads (Scrap boosters, ad chests, revives) are always opt-in. Ads can be removed with a purchase.</p>
+                    </details>
+                    <details class="kit-panel faq-item">
+                        <summary>Which devices can I play on?</summary>
+                        <p>Perimeter is out now on Android through Google Play. Follow us on X or Discord to hear about new platforms first.</p>
+                    </details>
+                    <details class="kit-panel faq-item">
+                        <summary>Is my progress saved if I switch phones?</summary>
+                        <p>Yes. Sign in with Google Play Games (or link a guest profile later) and your sectors, class mastery, factory layouts, gear, and cards sync through cloud saves.</p>
+                    </details>
+                    <details class="kit-panel faq-item">
+                        <summary>Do I need to be good at factory games?</summary>
+                        <p>No. The factory starts small, and saved blueprints let you place proven layouts in one go. Grow it as slowly or as fast as you like.</p>
+                    </details>
+                    <details class="kit-panel faq-item">
+                        <summary>How do I delete my account and data?</summary>
+                        <p>Open Settings &rarr; Account &rarr; Delete Account in the game, or email us with your Player ID. Details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+                    </details>
+                    <details class="kit-panel faq-item">
+                        <summary>I found a bug. Where do I report it?</summary>
+                        <p>Post it in the bug reports channel on our <a href="https://discord.gg/dzpsaGjPqs" target="_blank" rel="noopener">Discord</a> or email <a href="mailto:shieldarcofficial@gmail.com">shieldarcofficial@gmail.com</a>. A screenshot and your device model help a lot.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Download Banner -->
+        <section class="cta-banner-section">
+            <div class="container">
+                <div class="kit-panel banner-content reveal-item">
+                    <div class="banner-text">
+                        <h2>Ready to Defend the Perimeter?</h2>
+                        <p>Download Perimeter free on Google Play, or join our Discord to share factory blueprints and tower builds.</p>
+                    </div>
+                    <div class="banner-actions">
+                        <a href="https://play.google.com/store/apps/details?id=com.shieldarc.perimeter" class="btn btn-gold" target="_blank" rel="noopener">
+                            <span class="btn-ink-badge">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                                    <path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/>
+                                </svg>
+                            </span>
+                            <span>Get on Google Play</span>
+                        </a>
+                        <a href="https://discord.gg/dzpsaGjPqs" class="btn btn-violet" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                            </svg>
+                            <span>Join Discord</span>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" aria-hidden="true">
+        <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+        <div class="kit-panel lightbox-dialog">
+            <div class="lightbox-header">
+                <span class="lightbox-counter" id="lightboxCounter">1 / 13</span>
+                <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close screenshot">&#10005;</button>
+            </div>
+            <div class="lightbox-stage">
+                <button class="carousel-btn prev" id="lightboxPrev" type="button" aria-label="Previous screenshot">&#10094;</button>
+                <img src="" alt="" id="lightboxImg">
+                <button class="carousel-btn next" id="lightboxNext" type="button" aria-label="Next screenshot">&#10095;</button>
+            </div>
+            <p class="lightbox-caption" id="lightboxCaption">Home Screen &amp; Loadout Hub</p>
+        </div>
+    </div>
 
     <!-- Footer -->
     <footer>
         <div class="footer-content">
             <div class="footer-brand">
                 <div class="footer-logo">
-                    <img src="shieldArc1080.png" alt="Shield Arc Studio Logo" class="small-logo">
+                    <img src="shieldArc1080.png" alt="Shield Arc Logo" class="small-logo">
                     <span class="footer-title">Shield Arc</span>
                 </div>
                 <p class="footer-tagline">Indie game studio making PC &amp; Mobile games.</p>
@@ -340,22 +693,32 @@
 
             <div class="footer-nav">
                 <div class="footer-col">
-                    <span class="footer-heading">Game</span>
+                    <span class="footer-heading">Perimeter</span>
                     <a href="#trailer">Trailer</a>
+                    <a href="#loop">How It Plays</a>
+                    <a href="#classes">Tower Classes</a>
                     <a href="#features">Features</a>
                     <a href="#gallery">Screenshots</a>
+                    <a href="#faq">FAQ</a>
                 </div>
 
                 <div class="footer-col">
-                    <span class="footer-heading">Store &amp; Legal</span>
+                    <span class="footer-heading">Community</span>
                     <a href="https://play.google.com/store/apps/details?id=com.shieldarc.perimeter" target="_blank" rel="noopener">Google Play Store</a>
+                    <a href="https://discord.gg/dzpsaGjPqs" target="_blank" rel="noopener">Discord Server</a>
+                    <a href="https://x.com/Shield_Arc" target="_blank" rel="noopener">X (Twitter)</a>
+                    <a href="https://www.youtube.com/watch?v=S7LjdiKcKpY" target="_blank" rel="noopener">YouTube Trailer</a>
+                </div>
+
+                <div class="footer-col">
+                    <span class="footer-heading">Legal</span>
                     <a href="privacy.html">Privacy Policy</a>
+                    <a href="mailto:shieldarcofficial@gmail.com">shieldarcofficial@gmail.com</a>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- Modern Scripts -->
     <script src="script.js"></script>
 </body>
 </html>

@@ -68,3 +68,5 @@ User-agent: meta-externalagent
 Disallow: /
 
 # END Cloudflare Managed Content
+
+Sitemap: https://shieldarc.dev/sitemap.xml
